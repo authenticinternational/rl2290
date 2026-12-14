@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us | Authentic International</title>
+  <meta name="description" content="Company story, mission, vision and values.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Scripts: config first, then the site script (page code is in site.js, section 7) -->
+  <script src="config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-component="header"></div>
+
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <h1>About us</h1>
+      <p class="lead"><span data-setting="tagline">Trusted business partner</span></p>
+    </div></section>
+
+    <!-- COMPANY STORY (text comes from Settings: about_text) -->
+    <section class="section"><div class="container narrow">
+      <h2>Our story</h2>
+      <p class="prose" data-setting="about_text">Company story not added yet.</p>
+    </div></section>
+
+    <!-- MISSION / VISION / VALUES (Settings: mission, vision, values) -->
+    <section class="section section--tint"><div class="container"><div class="grid grid--3">
+      <article class="info-card"><h3>Mission</h3><p class="prose" data-setting="mission">Not added yet.</p></article>
+      <article class="info-card"><h3>Vision</h3><p class="prose" data-setting="vision">Not added yet.</p></article>
+      <article class="info-card"><h3>Values</h3><p class="prose" data-setting="values">Not added yet.</p></article>
+    </div></div></section>
+
+    <!-- ACHIEVEMENTS (Settings: achievements, one per line; the section hides itself if empty) -->
+    <section class="section" id="achievements-section"><div class="container narrow">
+      <h2>Achievements</h2>
+      <ul class="check-list" id="achievements"></ul>
+    </div></section>
+  </main>
+
+  <div data-component="footer"></div>
+</body>
+</html>

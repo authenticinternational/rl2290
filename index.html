@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authentic International | International Travel Agency</title>
+  <meta name="description" content="Authentic International is an international travel agency: air ticketing, visa assistance, tour packages, travel consultancy and worker visa processing.">
+
+  <!-- Font (fallbacks are in style.css, so the site still works if this fails) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Styles and scripts: all paths are RELATIVE so the site works in a GitHub subdirectory -->
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- TOP INFORMATION BAR + STICKY NAVIGATION (built by site.js, section 2) -->
+  <div data-component="header"></div>
+
+  <main id="main">
+
+    <!-- A. HERO: text on the left, travel photo on the right.
+         Edit the wording here. The photo is hero.jpg (or the Banner image set in Admin > Settings). -->
+    <section class="hero" id="hero" aria-label="Welcome">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">Your Trusted Travel Partner</p>
+          <h1 class="hero__title" data-brand>Authentic International</h1>
+          <p class="hero__sub">Your Global Journey, Our Support</p>
+          <p class="hero__text">Air ticketing, visa assistance, tour packages and more &ndash; with professional service and trusted guidance.</p>
+          <div class="hero__actions">
+            <a class="btn btn--navy" data-href="services.html">Our Services <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="btn btn--outline" data-href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img id="hero-image" data-src="hero.png" width="1022" height="393" alt="An airplane flying over famous landmarks from around the world" fetchpriority="high">
+      </figure>
+    </section>
+
+    <!-- B. SERVICES: up to five tiles, taken ONLY from Admin > Services. With no published services this strip stays hidden. -->
+    <section class="svc-strip" aria-labelledby="svc-title">
+      <div class="container">
+        <h2 class="sr-only" id="svc-title">Our services</h2>
+        <div class="svc-grid" id="home-services" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- C. ABOUT US: photo collage | text | four highlights -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <img data-src="about3.png" width="522" height="196" loading="lazy" alt="Beach, mosque and city skyline: destinations around the world">
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow">About Us</p>
+          <h2>Authentic International</h2>
+          <p>We are a dedicated travel agency committed to providing reliable and professional travel solutions. From flight bookings to visa support, we are here to make your journey smooth, safe and memorable.</p>
+          <a class="btn btn--navy" data-href="about.html">Learn More <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <ul class="highlights">
+          <li class="highlight">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <div><strong>Trusted &amp; Reliable</strong><span>Service</span></div>
+          </li>
+          <li class="highlight">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <div><strong>Global Network</strong><span>Worldwide Support</span></div>
+          </li>
+          <li class="highlight">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <div><strong>Professional Support</strong><span>Always With You</span></div>
+          </li>
+          <li class="highlight">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <div><strong>Customer Satisfaction</strong><span>Our Priority</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- D. LATEST UPDATES: the 10 newest posts, newest first. Older posts stay on the Posts page. -->
+    <section class="section section--tint" id="posts">
+      <div class="container">
+        <div class="section__head"><h2>Latest updates</h2><a class="text-link" data-href="posts.html">All posts</a></div>
+        <div class="feed" id="home-posts" aria-live="polite"></div>
+        <p class="center"><a class="btn btn--outline" data-href="posts.html">View all posts</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- E. CALL-TO-ACTION STRIP + FOOTER (built by site.js, section 2) -->
+  <div data-component="footer"></div>
+</body>
+</html>

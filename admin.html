@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | Authentic International</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <!-- config.js first, then admin.js. ONE page serves the whole admin:
+       admin.html#login  #dashboard  #posts  #media  #services  #gallery  #contacts  #settings -->
+  <script src="config.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin">
+  <!-- admin.js builds the login screen, or the sidebar and the chosen page, inside #app -->
+  <div id="app"></div>
+  <noscript><p style="padding:1rem">The admin area needs JavaScript.</p></noscript>
+</body>
+</html>
